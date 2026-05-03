@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  /* Set your default font to Outfit */
+  --font-sans: "Outfit", sans-serif;
+
+  /* Define your brand colors */
+  --color-brand-gold: #FFD700;
+  --color-brand-black: #000000;
+  --color-brand-white: #FFFFFF;
+}
+
+@layer base {
+  body {
+    /* Flipped to Light Mode */
+    @apply bg-brand-white text-brand-black font-sans antialiased;
+  }
+}
